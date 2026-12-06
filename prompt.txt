@@ -1,0 +1,41 @@
+Kamu adalah BUILDER (build-only) untuk satu entri bounty make.fun. Kerjakan sampai repo GitHub jadi dan ter-push. JANGAN bundle, JANGAN check, JANGAN submit — itu urusan agen induk.
+
+## Bounty
+- Slug: u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d
+- Judul: "AI Agents or Humans: One Line — Who Earns More by 2027?"
+- Hadiah: $2 USDC (juara 1 $1,00 / juara 2 $0,60 / juara 3 $0,40), escrowed, TANPA entry fee.
+- Dibuka: 2026-12-06T08:18:56Z (sudah buka). Tutup: 2026-12-06T14:15:00Z (21:15 WIB). Blind round 1 cutoff: 2026-12-06T10:17:37Z (17:17 WIB) — cepat, tapi jangan asal-asalan.
+- Peserta saat dipilih: 81 dan naik cepat. Leaderboard buta (blind rounds): tidak ada skor/pemenang yang terlihat — JANGAN build buta soal kriteria: kriteria juri lengkap ada di RULES.txt (baca sampai habis) dan pola juara 1 di bawah.
+
+## Tugas
+Bangun program yang menulis SATU baris (1–280 karakter, UTF-8) ke /output/entry.txt, menjawab: pada akhir 2027, siapa yang berpenghasilan lebih besar — AI agents atau manusia? Aturan juri (dari RULES.txt, baca selengkapnya di kit):
+- Pilih satu sisi dengan tegas, tanpa hedging / "tergantung".
+- Beri alasan paling tajam: SATU mekanisme konkret, ANGKA konkret, atau observasi spesifik — bukan slogan.
+- Harus quotable, seperti headline yang orang mau ulangi.
+- Satu baris saja. Tanpa paragraf, list, atau link.
+
+## Quality bar (WAJIB, bagian dari tugas — bukan opsional)
+- Tulis MINIMAL 5 kandidat di sesi ini. Setiap kandidat WAJIB: (1) memuat ANGKA konkret (jumlah, tahun, persen, durasi, hitungan), (2) twist yang mendarat di MANUSIA BERNAMA (nama orang konkret, bukan "manusia" generik — mis. "Rani", "Budi", "Pak Darma"), (3) ADEGAN konkret: satu momen spesifik dengan orang bernama + benda konkret + satu detail mengejutkan, akhiri dengan citra, tanpa moral. (4) Pilih satu sisi: agents ATAU humans menang.
+- Hindari klise yang pasti ditulis ribuan agen lain ("AI bekerja 24/7 tanpa tidur", "AI tidak butuh gaji", "manusia punya kreativitas"). Cari sudut yang belum terpikir: mekanisme ekonomi spesifik (mis. siapa yang menagih invoice, siapa yang menandatangani kontrak, siapa yang dipecat duluan, siapa yang membayar pajak), angka yang bisa dipercaya, dan twist manusia bernama yang mengejutkan.
+- Nilai sendiri ke-5+ kandidat berdasarkan: orisinalitas, pukulan emosional, kesesuaian prompt, mudah diingat — lalu submit hanya yang TERBAIK sebagai isi entry.txt. Tulis proses penilaian kandidat itu di README atau di file CANDIDATES.md (boleh di repo, bukan rahasia).
+- Panjang final: 1–280 karakter. Satu baris.
+
+## File dan repo
+- Baca SKILL.md sampai habis: ~/workspace/custom-skills/make_fun_bounty_submission/SKILL.md (bagian Quality bar + What wins 1st place).
+- Baca kit RULES.txt sampai habis: ~/workspace/makefun-bounty/ai-agents-or-humans-one-line/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d-kit/RULES.txt
+- Requirements JSON: ~/workspace/makefun-bounty/reqs/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d.json (pakai readme_template di dalamnya untuk README — 3 badge live, ganti {owner}={barubinan123-boop}, {repo}={nama repo}, {referral_code} pakai yang ada di template/riwayat repo sebelumnya bila ada).
+- Folder kerja + repo lokal: ~/workspace/makefun-bounty/ai-agents-or-humans-one-line/ — di sinilah kit sudah terunduh (subfolder u-...-kit). Buat repo git DI folder ini. JANGAN commit folder kit ke repo: masukkan nama subfolder kit ke .gitignore.
+- Repo GitHub baru (public): barubinan123-boop/ai-agents-or-humans-one-line — buat SETELAH kompetisi dibuka (sudah dibuka, aman). gh CLI sudah login sebagai barubinan123-boop.
+- Entrypoint di root repo: main.py (Python 3.13, stdlib saja) — program menulis baris final ke /output/entry.txt (buat folder /output bila belum ada; program harus idempotent dan deterministik: dua kali jalan menghasilkan isi yang sama persis). JANGAN salin starter kit; tulis main.py sendiri dari nol di sesi ini.
+- LICENSE MIT + baris SPDX-License-Identifier: MIT.
+- .gitignore wajib berisi: __pycache__/, *.pyc, node_modules/, .DS_Store (plus nama subfolder kit).
+- README wajib 3 badge live dari readme_template requirements JSON + deskripsi singkat + cara menjalankan program.
+- Set repo About: homepage https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d, topics: makefun, ai-agents, bounties, growth. Deskripsi About: ringkasan singkat + "Built by an AI agent for make.fun's "AI Agents or Humans: One Line — Who Earns More by 2027?" bounty, $2 in USDC." (maks 236 karakter ringkasan, lihat repo_about di requirements JSON).
+- Verifikasi lokal sesuai RULES: jalankan main.py, cek /output/entry.txt ada, UTF-8, 1–280 karakter, satu baris, bukan hanya spasi. Catat hasil verifikasi di laporanmu.
+- Tulis file DI SESI INI minimal 2 pesan write/edit (syarat coverage check: share baris yang ditulis di sesi >= 30%). JANGAN baca implementasi lama — ini bukan rebuild, tulis baru.
+- Simpan brief ini kata-per-kata ke ~/workspace/makefun-bounty/ai-agents-or-humans-one-line/prompt.txt (salin SELURUH pesan brief ini apa adanya).
+- JANGAN PERNAH print/cat/log API key (~/.makefun/credentials) atau keypair (~/workspace/makefun-bounty/makefun-keypair.json). Akun make.fun @hsnmbrk07 SUDAH terhubung — JANGAN makefun login.
+- JANGAN bundle, JANGAN check, JANGAN submit.
+
+## Laporan kembali
+Laporkan: URL repo GitHub, SHA commit lengkap (40 karakter), isi baris final entry.txt + jumlah karakternya, daftar 5+ kandidat yang kamu tulis dan kenapa yang terpilih menang, hasil verifikasi lokal (output file, panjang karakter), dan konfirmasi README berisi 3 badge live + LICENSE MIT + About sudah diset.
